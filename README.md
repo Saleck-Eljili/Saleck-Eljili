@@ -14,7 +14,7 @@
 
 <br />
 
-I am a **Lead DevOps & Cloud Architect** and **Senior Full Stack Developer** with over 6 years of experience. I design robust cloud architectures and develop high-performance software solutions to turn technical challenges into growth opportunities.
+I am a **Lead DevOps & Cloud Architect** and **Senior Full Stack Developer** with over 7 years of experience. I design robust cloud architectures and develop high-performance software solutions to turn technical challenges into growth opportunities.
 
 - 🔭 I’m currently working as a **Senior Full Stack Developer at Estreem**.
 - 🌱 I’m currently exploring advanced **Kubernetes orchestration** and **AI integration**.
